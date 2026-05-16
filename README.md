@@ -4,9 +4,9 @@ A simple tool for generating ASCII art from text and images.
 
 ## Features
 
-- Convert text to ASCII art using a variaty of fonts
+- Convert text to ASCII art using a variety of fonts
 - Convert images to ASCII art
-- Supports custum output widths
+- Supports custom output widths
 - Export to plain text or HTML
 
 ## Usage
